@@ -1,0 +1,6 @@
+pip install -qU langchain-google-genai
+langchain
+longchain-community
+langchain-text-splitters
+dotenv
+pypdf
